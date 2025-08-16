@@ -1,0 +1,13 @@
+{
+  "searchPlaceholder": "Search products, orders, customers…",
+  "languageLabel": "Language",
+  "dashboard": "Dashboard",
+  "products": "Products",
+  "insertProduct": "Insert Product",
+  "productList": "Product List",
+  "orders": "Orders",
+  "customers": "Customers",
+  "promotions": "Promotions",
+  "inventory": "Inventory",
+  "settings": "Settings"
+}
