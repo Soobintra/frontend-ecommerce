@@ -1,25 +1,25 @@
 {
-  "short_name": "Bean & Bloom Café",
-  "name": "Small-batch roastery & neighborhood café serving specialty coffee, fresh pastries, brunch, and cozy vibes in Cambodia. Open daily. Order ahead or swing by.",
+  "short_name": "Khmer 23 Shop",
+  "name": "Khmer 23 Shop — Trendy Cambodian Fashion. Discover the latest styles in clothing, streetwear, and accessories for men and women.",
   "icons": [
     {
-      "src": "1.5M-logo_Color.png",
+      "src": "MyLogo.png",
       "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/x-icon"
+      "type": "image/jpg"
     },
     {
-      "src": "1.5M-logo_Color.png",
-      "type": "image/png",
+      "src": "MyLogo.png",
+      "type": "image/jpg",
       "sizes": "192x192"
     },
     {
-      "src": "1.5M-logo_Color.png",
-      "type": "image/png",
+      "src": "MyLogo.png",
+      "type": "image/jpg",
       "sizes": "512x512"
     }
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
+  "theme_color": "#e91e63",
   "background_color": "#ffffff"
 }
